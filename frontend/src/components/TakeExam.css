@@ -1,0 +1,57 @@
+.take-exam {
+  padding: 40px;
+  background: #eef2ff;
+  min-height: 100vh;
+}
+
+.take-exam h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.question-box {
+  background: white;
+  padding: 20px;
+  margin: 15px auto;
+  width: 700px;
+  max-width: 90%;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+.question-box p {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.question-box label {
+  display: block;
+  font-size: 16px;
+  margin: 6px 0;
+}
+
+.question-box input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 2px solid #4c73ff;
+}
+
+.submit-btn {
+  margin: 30px auto;
+  display: block;
+  background: #1464ff;
+  color: white;
+  padding: 14px 18px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #0f4fcc;
+}

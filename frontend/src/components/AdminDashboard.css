@@ -1,0 +1,391 @@
+/* ============================================
+   ADMIN DASHBOARD - MODERN CSS STYLES
+   ============================================ */
+
+/* Background & Base Layout */
+.admin-dashboard-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+  padding: 2rem;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.admin-dashboard-bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.admin-overlay {
+  position: relative;
+  z-index: 1;
+}
+
+/* ============================================
+   HEADER SECTION
+   ============================================ */
+
+.admin-dashboard-bg h1 {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  animation: fadeInDown 0.6s ease;
+}
+
+.admin-dashboard-bg header p {
+  animation: fadeInDown 0.8s ease;
+}
+
+/* Header Buttons */
+.admin-dashboard-bg header button {
+  font-weight: 600;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.admin-dashboard-bg header button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.admin-dashboard-bg header button:active {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* ============================================
+   DASHBOARD CARDS
+   ============================================ */
+
+.dashboard-card {
+  background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 
+    0 4px 6px rgba(0, 0, 0, 0.07),
+    0 1px 3px rgba(0, 0, 0, 0.06);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 2px solid transparent;
+  position: relative;
+  overflow: hidden;
+  animation: fadeInUp 0.6s ease;
+  animation-fill-mode: both;
+}
+
+.dashboard-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(102, 126, 234, 0.1), transparent);
+  transition: left 0.5s ease;
+}
+
+.dashboard-card:hover::before {
+  left: 100%;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 
+    0 20px 40px rgba(102, 126, 234, 0.2),
+    0 10px 20px rgba(0, 0, 0, 0.1);
+  border-color: #667eea;
+}
+
+.dashboard-card h2 {
+  color: #2d3748;
+  transition: color 0.3s ease;
+}
+
+.dashboard-card:hover h2 {
+  color: #667eea;
+}
+
+.dashboard-card p {
+  color: #4a5568;
+  line-height: 1.6;
+}
+
+.dashboard-card button {
+  transition: all 0.3s ease;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-card button:hover {
+  background-color: #5a67d8 !important;
+  transform: translateX(5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Stagger Animation */
+.dashboard-card:nth-child(1) { animation-delay: 0.1s; }
+.dashboard-card:nth-child(2) { animation-delay: 0.2s; }
+.dashboard-card:nth-child(3) { animation-delay: 0.3s; }
+.dashboard-card:nth-child(4) { animation-delay: 0.4s; }
+.dashboard-card:nth-child(5) { animation-delay: 0.5s; }
+
+/* ============================================
+   STATS BOXES
+   ============================================ */
+
+.stats-box {
+  background: linear-gradient(135deg, #f6f8fb 0%, #e9ecef 100%);
+  padding: 1.75rem 1.25rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 
+    0 3px 6px rgba(0, 0, 0, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+.stats-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #667eea, #764ba2, #f093fb);
+  transform: translateX(-100%);
+  transition: transform 0.5s ease;
+}
+
+.stats-box:hover::before {
+  transform: translateX(0);
+}
+
+.stats-box:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 
+    0 8px 16px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  border-color: #667eea;
+}
+
+.stats-box p {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #6b7280;
+  font-size: 0.75rem;
+}
+
+.stats-box h2 {
+  margin-top: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.stats-box:hover h2 {
+  transform: scale(1.1);
+}
+
+/* ============================================
+   SECTIONS
+   ============================================ */
+
+section {
+  animation: fadeIn 0.8s ease;
+}
+
+.bg-white.bg-opacity-95 {
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.bg-white.bg-opacity-95:hover {
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* ============================================
+   LOADING SPINNER
+   ============================================ */
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* ============================================
+   RESPONSIBILITIES LIST
+   ============================================ */
+
+section ul li {
+  padding: 0.75rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  background: rgba(102, 126, 234, 0.02);
+}
+
+section ul li:hover {
+  background: rgba(102, 126, 234, 0.08);
+  transform: translateX(5px);
+  padding-left: 1rem;
+}
+
+section ul li span:first-child {
+  font-size: 1.1rem;
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ============================================
+   SCROLLBAR STYLING
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+  border: 2px solid #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #5568d3 0%, #653a8b 100%);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+  .admin-dashboard-bg {
+    padding: 1rem;
+  }
+
+  .admin-dashboard-bg h1 {
+    font-size: 2rem;
+  }
+
+  .dashboard-card {
+    padding: 1.25rem;
+  }
+
+  .stats-box {
+    padding: 1.25rem 1rem;
+  }
+
+  .stats-box h2 {
+    font-size: 2rem;
+  }
+
+  section ul li {
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-dashboard-bg {
+    padding: 0.75rem;
+  }
+
+  .admin-dashboard-bg h1 {
+    font-size: 1.75rem;
+  }
+
+  .dashboard-card {
+    padding: 1rem;
+  }
+
+  .stats-box {
+    padding: 1rem 0.75rem;
+  }
+}
+
+/* ============================================
+   FOCUS STATES (Accessibility)
+   ============================================ */
+
+.dashboard-card:focus,
+button:focus {
+  outline: 3px solid #667eea;
+  outline-offset: 2px;
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+  .admin-dashboard-bg {
+    background: white;
+    padding: 1rem;
+  }
+
+  .admin-dashboard-bg::before {
+    display: none;
+  }
+
+  header button {
+    display: none;
+  }
+
+  .dashboard-card,
+  .stats-box {
+    break-inside: avoid;
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+}

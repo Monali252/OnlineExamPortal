@@ -1,0 +1,98 @@
+.exam-container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.exam-container h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+
+/* TABLE */
+.exam-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.exam-table th,
+.exam-table td {
+  border: 1px solid #e3e3e3;
+  padding: 12px;
+  text-align: center;
+}
+
+.exam-table th {
+  background: #f5f5f5;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 14px;
+  color: #333;
+}
+
+.exam-table tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.exam-table tr:hover {
+  background: #eef6ff;
+  transition: 0.2s ease-in-out;
+}
+
+
+/* BUTTONS */
+.btn-add {
+  background-color: #007bff;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  margin-right: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-add:hover {
+  background-color: #0056b3;
+}
+
+.btn-view {
+  background-color: #28a745;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-view:hover {
+  background-color: #1d7d32;
+}
+
+
+/* SMALL RESPONSIVE FIXES */
+@media (max-width: 600px) {
+  .exam-container {
+    padding: 15px;
+  }
+
+  .exam-table th,
+  .exam-table td {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .btn-add,
+  .btn-view {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+}
